@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Other Side of Midnight</title><style>*{box-sizing:border-box;margin:0;padding:0}html{color-scheme:dark}body{min-height:100dvh;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+.s{display:none;min-height:100dvh;padding:calc(env(safe-area-inset-top) + 56px) 22px calc(env(safe-area-inset-bottom) + 40px);max-width:560px;margin:auto}
+.s.on{display:block;animation:in 1.1s ease}@keyframes in{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
+p{white-space:pre-line;font-size:18px;line-height:1.65}button{font:inherit;color:inherit;cursor:pointer;background:none;border:1px solid currentColor;min-height:48px;padding:12px 22px;margin-top:28px}
+button:focus-visible{outline:2px solid #e3b56b;outline-offset:3px}button:disabled{opacity:.4;cursor:default}
+#snd{position:fixed;z-index:9;top:calc(env(safe-area-inset-top) + 8px);right:10px;margin:0;font-size:13px;min-height:40px;padding:6px 14px;background:#000a;color:#eee}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}body{background:#100908;color:#ead9bd;font-family:Cochin,'Cormorant Garamond',Georgia,serif;text-align:center}
+h1{font-weight:400;font-size:clamp(38px,11vw,62px);margin:5vh 0 24px;line-height:1.1}h2{font-weight:400;font-size:24px;margin-bottom:24px}
+#a{background:repeating-linear-gradient(90deg,#1c0e09 0 38px,#27140d 39px 41px,#1c0e09 42px 90px)}
+.card{background:#e9dcc3;color:#2b130f;padding:28px 20px;border:1px solid #a98546;outline:4px solid #e9dcc3;box-shadow:0 30px 60px #000c}
+button{border-color:#b9924f}.key{width:200px;height:96px;margin:30px auto;border-radius:48px 12px 12px 48px;background:linear-gradient(135deg,#f3d38a,#8a6428,#d9b266);color:#2a1a05;font-size:34px;line-height:96px;box-shadow:0 20px 40px #000}.key:before{content:'○ ';font-size:26px}
+.hall{display:flex;gap:10px;margin:40px -10px 0;padding:60px 8px 0;background:radial-gradient(ellipse at 50% 0,#f2c57955,transparent 60%),#4a151c;border-bottom:40px solid #cbbba0;perspective:700px}
+.door{flex:1;height:270px;margin:0;padding:8px;background:linear-gradient(90deg,#2a140b,#5a3019,#2a140b);border:4px solid #a98546;border-bottom:0;transform-origin:left;transition:transform .9s;font-size:14px;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
+.door b{font-size:22px;font-weight:400}.door:after{content:'';width:14px;height:14px;border-radius:50%;background:#e8c577;align-self:flex-end;margin-bottom:80px}.door.open{transform:rotateY(-72deg)}
+.r1{background:radial-gradient(at 50% 0,#8a6531,#1b100a 65%)}.r2{background:radial-gradient(at 50% 0,#70202d,#150708 70%)}.r3{background:linear-gradient(#0d1426,#3b2b35 60%,#8a6531)}
+.wall{display:flex;gap:8px;margin-bottom:30px}.wall span{flex:1;aspect-ratio:3/4;border:5px solid #a98546;background:radial-gradient(circle at 50% 30%,#f0c77c,#53221c 45%,#150b09)}.wall img{width:100%;height:100%;object-fit:cover}</style></head><body>
+<button id="snd" aria-pressed="false">Music: off</button>
+<section class="s on" id="a"><h1>The Other Side<br>of Midnight</h1><div class="card"><p>PRIVATE INVITATION
+
+GUEST: DEMIANA
+DATE: DECEMBER 31, 2026
+ROOM: 2027
+
+An invitation has been prepared.
+
+Your presence is expected.
+
+The rest will be revealed inside.</p></div><button data-go="c">ACCEPT INVITATION</button></section>
+<section class="s" id="c"><h2>Check-in</h2><p>Good evening, Demiana.
+
+Your reservation is confirmed.
+
+Everything has been prepared for your arrival.
+
+We hope you enjoy your stay.</p><div class="key">2027</div><button data-go="h">Take your key</button></section>
+<section class="s" id="h"><p>Every room has something different waiting behind it.
+
+Take your time.
+
+There’s no need to rush.</p><div class="hall"><button class="door" data-r="1"><b>01</b>The Moments</button><button class="door" data-r="2"><b>02</b>The Unsaid</button><button class="door" data-r="3"><b>03</b>The Next Chapter</button></div><p id="ct">0 of 3 rooms visited</p><button id="out" data-go="o" disabled>Check out</button></section><section class="s room r1" id="m1"><h2>ROOM 01 — THE MOMENTS</h2><div class="wall"><span><img src="photos/1.jpg" alt="" onerror="this.remove()"></span><span><img src="photos/2.jpg" alt="" onerror="this.remove()"></span><span><img src="photos/3.jpg" alt="" onerror="this.remove()"></span></div><p class="card">Not every moment needs a special explanation.
+
+Some pictures speak for themselves.
+
+Some memories come back without warning.
+
+And some moments become more meaningful as time passes.
+
+Here’s a little collection of things worth keeping.</p><button data-go="h">Back to the corridor</button></section><section class="s room r2" id="m2"><h2>ROOM 02 — THE UNSAID</h2><p class="card">Demiana,
+
+Sometimes a simple message can say things that don’t always find their way into everyday conversations.
+
+So here’s a little reminder:
+
+I hope you never run out of reasons to smile.
+
+I hope you find happiness in unexpected places.
+
+And I hope you always have something exciting waiting around the corner.</p><button data-go="h">Back to the corridor</button></section><section class="s room r3" id="m3"><h2>ROOM 03 — THE NEXT CHAPTER</h2><p class="card">There’s a whole new year waiting.
+
+New places, new experiences, new stories, and probably a few unexpected situations along the way.
+
+You don’t have to figure everything out right now.
+
+Just enjoy what’s coming, appreciate what you have, and give yourself the chance to make this year special.</p><button data-go="h">Back to the corridor</button></section><section class="s" id="o"><h2>Check-out</h2><p class="card">Your stay is coming to an end.
+
+But this doesn’t have to be the end of the story.
+
+Demiana,
+
+I hope 2027 brings you beautiful experiences, genuine happiness, and memories you’ll want to revisit.
+
+May the unexpected turn out to be wonderful, and may the ordinary days become some of your favorite ones.
+
+Thank you for checking in.
+
+See you on the other side of midnight.
+
+HAPPY NEW YEAR, DEMIANA.
+
+CHECK-OUT COMPLETE.
+WELCOME TO 2027.</p><button data-go="a">Read the invitation again</button></section>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+function go(id){$$('.s').forEach(e=>e.classList.toggle('on',e.id===id));scrollTo(0,0)}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+let ac,gain,playing=false;
+function audio(){if(ac)return;ac=new(window.AudioContext||window.webkitAudioContext)();gain=ac.createGain();gain.gain.value=0;gain.connect(ac.destination);
+[130.8,196,246.9].forEach(f=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.value=.3;o.connect(g).connect(gain);o.start()});}
+$('#snd').onclick=e=>{audio();ac.resume();playing=!playing;gain.gain.setTargetAtTime(playing?.07:0,ac.currentTime,.4);e.target.textContent='Music: '+(playing?'on':'off');e.target.setAttribute('aria-pressed',playing)};
+const seen=new Set;$$('.door').forEach(d=>d.onclick=()=>{d.classList.add('open');setTimeout(()=>{d.classList.remove('open');seen.add(d.dataset.r);$('#ct').textContent=seen.size+' of 3 rooms visited';$('#out').disabled=seen.size<3;go('m'+d.dataset.r)},850)});
+</script></body></html>
